@@ -1,0 +1,23 @@
+name: koru
+type: remote
+dynamic:
+  tools: true
+meta:
+  category: productivity
+  tags:
+    - productivity
+    - notes
+    - documents
+    - knowledge-base
+    - remote
+about:
+  title: Koru
+  description: Search, read, create and edit the notes and documents in your Koru Cloud workspaces. Needs Koru Cloud; reaches only the Profiles you approve.
+  icon: https://www.koru.do/icon.png
+remote:
+  transport_type: streamable-http
+  url: https://mcp.koru.do/mcp
+oauth:
+  - provider: koru
+    secret: koru.personal_access_token
+    env: KORU_PERSONAL_ACCESS_TOKEN
